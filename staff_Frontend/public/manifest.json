@@ -1,0 +1,17 @@
+{
+  "name": "CAMS Staff — HOD & Faculty Portal",
+  "short_name": "CAMS Staff",
+  "description": "HOD & Faculty Academic Administration Portal for SVR Engineering College (Autonomous), Nandyal",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8f9fa",
+  "theme_color": "#713494",
+  "categories": ["education", "productivity", "management"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
